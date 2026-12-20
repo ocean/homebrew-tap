@@ -1,8 +1,8 @@
 class Fm1probe < Formula
   desc "Inspect, check, monitor, simulate and update M-VAVE FM-1 synthesisers"
   homepage "https://github.com/ocean/FM1Kit"
-  url "https://github.com/ocean/FM1Kit/archive/refs/tags/0.8.0.tar.gz"
-  sha256 "8931aecb269c920c35e605a90f208b8bbbd4d3a8e3a19378753b651784f090b0"
+  url "https://github.com/ocean/FM1Kit/archive/refs/tags/0.9.0.tar.gz"
+  sha256 "8d81742da51f3fe150dbaa5c3289faf3bf9f99896b03198b3b9f03f962313e08"
   license "MIT"
   head "https://github.com/ocean/FM1Kit.git", branch: "main"
 
