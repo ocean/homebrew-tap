@@ -8,8 +8,9 @@ class Fm1probe < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/ocean/tap"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "8d4db283068cb3f9dc81c61e91160ac9457a9d2bbd971eb8adefe5d9758993b2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "e6acf563d2540fea077e0e9a273da6600cdccdac627aeb8d3cb2672599f6f3d6"
+    manifest_sha256 "daf7b5bbb776045f0042f42a8b27d925c369679286e3623024b728c2b75dbb8d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "c9c3cfada873c5cd29590d39a06b780b0e724034fb6c71445516ab9173af5d8c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "8e104edc2b4307dbab7163369ee747106962bbc227028eccbc4d23466a9fc08a"
   end
 
   depends_on xcode: ["16.3", :build]
